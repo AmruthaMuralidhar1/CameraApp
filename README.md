@@ -24,3 +24,21 @@ Clicksy is a smart photography assistant built with Python, OpenCV, and MediaPip
 2. Install the required dependencies:
    ```bash
    pip install -r requirements.txt
+   ```
+3. Place your reference photo at best_photos/1.png.
+
+## Usage
+Run the script from your terminal:
+```Bash
+python main.py
+```
+Follow the interactive terminal prompts to enable or disable features, and use the following keyboard controls while the camera feed is open:
+
+0-4: Switch color filters (Normal, Grayscale, Sepia, Warm, Cool)
+a: Toggle sunglasses accessory
+b: Cycle background modes
+s: Take a snapshot and save to the output directory
+q: Quit the application
+
+License
+All Rights Reserved © Amrutha Muralidhar
